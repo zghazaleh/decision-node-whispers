@@ -9,66 +9,31 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as SoundTestRouteImport } from './routes/sound-test'
-import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
-import { Route as NarrationPreviewRouteImport } from './routes/narration-preview'
-import { Route as MissionsLegacyRouteImport } from './routes/missions-legacy'
-import { Route as MissionsRouteImport } from './routes/missions'
-import { Route as JournalRouteImport } from './routes/journal'
-import { Route as HowItWorksRouteImport } from './routes/how-it-works'
-import { Route as AuthRouteImport } from './routes/auth'
-import { Route as AnalysisRouteImport } from './routes/analysis'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as MissionsNRouteImport } from './routes/missions_.$n'
-import { Route as MissionIdRouteImport } from './routes/mission.$id'
-import { Route as DiagnosticsAudioRouteImport } from './routes/diagnostics.audio'
-import { Route as BlogDecisionMakingFrameworksGuideRouteImport } from './routes/blog.decision-making-frameworks-guide'
-import { Route as ApiTranscribeRouteImport } from './routes/api/transcribe'
-import { Route as ApiChatRouteImport } from './routes/api/chat'
-import { Route as AdminSoundRouteImport } from './routes/admin.sound'
-import { Route as AdminGscVerifyRouteImport } from './routes/admin.gsc-verify'
-import { Route as AdminGscRouteImport } from './routes/admin.gsc'
-import { Route as AdminGithubRouteImport } from './routes/admin.github'
+import { Route as AnalysisRouteImport } from './routes/analysis'
+import { Route as AuthRouteImport } from './routes/auth'
+import { Route as HowItWorksRouteImport } from './routes/how-it-works'
+import { Route as JournalRouteImport } from './routes/journal'
+import { Route as MissionsRouteImport } from './routes/missions'
+import { Route as MissionsLegacyRouteImport } from './routes/missions-legacy'
+import { Route as NarrationPreviewRouteImport } from './routes/narration-preview'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as SoundTestRouteImport } from './routes/sound-test'
 import { Route as AdminEvaluationRouteImport } from './routes/admin.evaluation'
+import { Route as AdminGithubRouteImport } from './routes/admin.github'
+import { Route as AdminGscRouteImport } from './routes/admin.gsc'
+import { Route as AdminGscVerifyRouteImport } from './routes/admin.gsc-verify'
+import { Route as AdminSoundRouteImport } from './routes/admin.sound'
+import { Route as ApiChatRouteImport } from './routes/api/chat'
+import { Route as ApiTranscribeRouteImport } from './routes/api/transcribe'
+import { Route as BlogDecisionMakingFrameworksGuideRouteImport } from './routes/blog.decision-making-frameworks-guide'
+import { Route as DiagnosticsAudioRouteImport } from './routes/diagnostics.audio'
+import { Route as MissionIdRouteImport } from './routes/mission.$id'
+import { Route as MissionsNRouteImport } from './routes/missions_.$n'
 
-const SoundTestRoute = SoundTestRouteImport.update({
-  id: '/sound-test',
-  path: '/sound-test',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
-  id: '/sitemap.xml',
-  path: '/sitemap.xml',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const NarrationPreviewRoute = NarrationPreviewRouteImport.update({
-  id: '/narration-preview',
-  path: '/narration-preview',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MissionsLegacyRoute = MissionsLegacyRouteImport.update({
-  id: '/missions-legacy',
-  path: '/missions-legacy',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MissionsRoute = MissionsRouteImport.update({
-  id: '/missions',
-  path: '/missions',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const JournalRoute = JournalRouteImport.update({
-  id: '/journal',
-  path: '/journal',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const HowItWorksRoute = HowItWorksRouteImport.update({
-  id: '/how-it-works',
-  path: '/how-it-works',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AuthRoute = AuthRouteImport.update({
-  id: '/auth',
-  path: '/auth',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AnalysisRoute = AnalysisRouteImport.update({
@@ -76,24 +41,79 @@ const AnalysisRoute = AnalysisRouteImport.update({
   path: '/analysis',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const AuthRoute = AuthRouteImport.update({
+  id: '/auth',
+  path: '/auth',
   getParentRoute: () => rootRouteImport,
 } as any)
-const MissionsNRoute = MissionsNRouteImport.update({
-  id: '/missions_/$n',
-  path: '/missions/$n',
+const HowItWorksRoute = HowItWorksRouteImport.update({
+  id: '/how-it-works',
+  path: '/how-it-works',
   getParentRoute: () => rootRouteImport,
 } as any)
-const MissionIdRoute = MissionIdRouteImport.update({
-  id: '/mission/$id',
-  path: '/mission/$id',
+const JournalRoute = JournalRouteImport.update({
+  id: '/journal',
+  path: '/journal',
   getParentRoute: () => rootRouteImport,
 } as any)
-const DiagnosticsAudioRoute = DiagnosticsAudioRouteImport.update({
-  id: '/diagnostics/audio',
-  path: '/diagnostics/audio',
+const MissionsRoute = MissionsRouteImport.update({
+  id: '/missions',
+  path: '/missions',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MissionsLegacyRoute = MissionsLegacyRouteImport.update({
+  id: '/missions-legacy',
+  path: '/missions-legacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NarrationPreviewRoute = NarrationPreviewRouteImport.update({
+  id: '/narration-preview',
+  path: '/narration-preview',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SoundTestRoute = SoundTestRouteImport.update({
+  id: '/sound-test',
+  path: '/sound-test',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminEvaluationRoute = AdminEvaluationRouteImport.update({
+  id: '/admin/evaluation',
+  path: '/admin/evaluation',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminGithubRoute = AdminGithubRouteImport.update({
+  id: '/admin/github',
+  path: '/admin/github',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminGscRoute = AdminGscRouteImport.update({
+  id: '/admin/gsc',
+  path: '/admin/gsc',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminGscVerifyRoute = AdminGscVerifyRouteImport.update({
+  id: '/admin/gsc-verify',
+  path: '/admin/gsc-verify',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminSoundRoute = AdminSoundRouteImport.update({
+  id: '/admin/sound',
+  path: '/admin/sound',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiChatRoute = ApiChatRouteImport.update({
+  id: '/api/chat',
+  path: '/api/chat',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiTranscribeRoute = ApiTranscribeRouteImport.update({
+  id: '/api/transcribe',
+  path: '/api/transcribe',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogDecisionMakingFrameworksGuideRoute =
@@ -102,39 +122,19 @@ const BlogDecisionMakingFrameworksGuideRoute =
     path: '/blog/decision-making-frameworks-guide',
     getParentRoute: () => rootRouteImport,
   } as any)
-const ApiTranscribeRoute = ApiTranscribeRouteImport.update({
-  id: '/api/transcribe',
-  path: '/api/transcribe',
+const DiagnosticsAudioRoute = DiagnosticsAudioRouteImport.update({
+  id: '/diagnostics/audio',
+  path: '/diagnostics/audio',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiChatRoute = ApiChatRouteImport.update({
-  id: '/api/chat',
-  path: '/api/chat',
+const MissionIdRoute = MissionIdRouteImport.update({
+  id: '/mission/$id',
+  path: '/mission/$id',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AdminSoundRoute = AdminSoundRouteImport.update({
-  id: '/admin/sound',
-  path: '/admin/sound',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminGscVerifyRoute = AdminGscVerifyRouteImport.update({
-  id: '/admin/gsc-verify',
-  path: '/admin/gsc-verify',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminGscRoute = AdminGscRouteImport.update({
-  id: '/admin/gsc',
-  path: '/admin/gsc',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminGithubRoute = AdminGithubRouteImport.update({
-  id: '/admin/github',
-  path: '/admin/github',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminEvaluationRoute = AdminEvaluationRouteImport.update({
-  id: '/admin/evaluation',
-  path: '/admin/evaluation',
+const MissionsNRoute = MissionsNRouteImport.update({
+  id: '/missions_/$n',
+  path: '/missions/$n',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -306,60 +306,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/sound-test': {
-      id: '/sound-test'
-      path: '/sound-test'
-      fullPath: '/sound-test'
-      preLoaderRoute: typeof SoundTestRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sitemap.xml': {
-      id: '/sitemap.xml'
-      path: '/sitemap.xml'
-      fullPath: '/sitemap.xml'
-      preLoaderRoute: typeof SitemapDotxmlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/narration-preview': {
-      id: '/narration-preview'
-      path: '/narration-preview'
-      fullPath: '/narration-preview'
-      preLoaderRoute: typeof NarrationPreviewRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/missions-legacy': {
-      id: '/missions-legacy'
-      path: '/missions-legacy'
-      fullPath: '/missions-legacy'
-      preLoaderRoute: typeof MissionsLegacyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/missions': {
-      id: '/missions'
-      path: '/missions'
-      fullPath: '/missions'
-      preLoaderRoute: typeof MissionsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/journal': {
-      id: '/journal'
-      path: '/journal'
-      fullPath: '/journal'
-      preLoaderRoute: typeof JournalRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/how-it-works': {
-      id: '/how-it-works'
-      path: '/how-it-works'
-      fullPath: '/how-it-works'
-      preLoaderRoute: typeof HowItWorksRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/auth': {
-      id: '/auth'
-      path: '/auth'
-      fullPath: '/auth'
-      preLoaderRoute: typeof AuthRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/analysis': {
@@ -369,74 +320,67 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AnalysisRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/auth': {
+      id: '/auth'
+      path: '/auth'
+      fullPath: '/auth'
+      preLoaderRoute: typeof AuthRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/missions_/$n': {
-      id: '/missions_/$n'
-      path: '/missions/$n'
-      fullPath: '/missions/$n'
-      preLoaderRoute: typeof MissionsNRouteImport
+    '/how-it-works': {
+      id: '/how-it-works'
+      path: '/how-it-works'
+      fullPath: '/how-it-works'
+      preLoaderRoute: typeof HowItWorksRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/mission/$id': {
-      id: '/mission/$id'
-      path: '/mission/$id'
-      fullPath: '/mission/$id'
-      preLoaderRoute: typeof MissionIdRouteImport
+    '/journal': {
+      id: '/journal'
+      path: '/journal'
+      fullPath: '/journal'
+      preLoaderRoute: typeof JournalRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/diagnostics/audio': {
-      id: '/diagnostics/audio'
-      path: '/diagnostics/audio'
-      fullPath: '/diagnostics/audio'
-      preLoaderRoute: typeof DiagnosticsAudioRouteImport
+    '/missions': {
+      id: '/missions'
+      path: '/missions'
+      fullPath: '/missions'
+      preLoaderRoute: typeof MissionsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/blog/decision-making-frameworks-guide': {
-      id: '/blog/decision-making-frameworks-guide'
-      path: '/blog/decision-making-frameworks-guide'
-      fullPath: '/blog/decision-making-frameworks-guide'
-      preLoaderRoute: typeof BlogDecisionMakingFrameworksGuideRouteImport
+    '/missions-legacy': {
+      id: '/missions-legacy'
+      path: '/missions-legacy'
+      fullPath: '/missions-legacy'
+      preLoaderRoute: typeof MissionsLegacyRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/transcribe': {
-      id: '/api/transcribe'
-      path: '/api/transcribe'
-      fullPath: '/api/transcribe'
-      preLoaderRoute: typeof ApiTranscribeRouteImport
+    '/narration-preview': {
+      id: '/narration-preview'
+      path: '/narration-preview'
+      fullPath: '/narration-preview'
+      preLoaderRoute: typeof NarrationPreviewRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/chat': {
-      id: '/api/chat'
-      path: '/api/chat'
-      fullPath: '/api/chat'
-      preLoaderRoute: typeof ApiChatRouteImport
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/admin/sound': {
-      id: '/admin/sound'
-      path: '/admin/sound'
-      fullPath: '/admin/sound'
-      preLoaderRoute: typeof AdminSoundRouteImport
+    '/sound-test': {
+      id: '/sound-test'
+      path: '/sound-test'
+      fullPath: '/sound-test'
+      preLoaderRoute: typeof SoundTestRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/admin/gsc-verify': {
-      id: '/admin/gsc-verify'
-      path: '/admin/gsc-verify'
-      fullPath: '/admin/gsc-verify'
-      preLoaderRoute: typeof AdminGscVerifyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/gsc': {
-      id: '/admin/gsc'
-      path: '/admin/gsc'
-      fullPath: '/admin/gsc'
-      preLoaderRoute: typeof AdminGscRouteImport
+    '/admin/evaluation': {
+      id: '/admin/evaluation'
+      path: '/admin/evaluation'
+      fullPath: '/admin/evaluation'
+      preLoaderRoute: typeof AdminEvaluationRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admin/github': {
@@ -446,11 +390,67 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminGithubRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/admin/evaluation': {
-      id: '/admin/evaluation'
-      path: '/admin/evaluation'
-      fullPath: '/admin/evaluation'
-      preLoaderRoute: typeof AdminEvaluationRouteImport
+    '/admin/gsc': {
+      id: '/admin/gsc'
+      path: '/admin/gsc'
+      fullPath: '/admin/gsc'
+      preLoaderRoute: typeof AdminGscRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/gsc-verify': {
+      id: '/admin/gsc-verify'
+      path: '/admin/gsc-verify'
+      fullPath: '/admin/gsc-verify'
+      preLoaderRoute: typeof AdminGscVerifyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/sound': {
+      id: '/admin/sound'
+      path: '/admin/sound'
+      fullPath: '/admin/sound'
+      preLoaderRoute: typeof AdminSoundRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/chat': {
+      id: '/api/chat'
+      path: '/api/chat'
+      fullPath: '/api/chat'
+      preLoaderRoute: typeof ApiChatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/transcribe': {
+      id: '/api/transcribe'
+      path: '/api/transcribe'
+      fullPath: '/api/transcribe'
+      preLoaderRoute: typeof ApiTranscribeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/decision-making-frameworks-guide': {
+      id: '/blog/decision-making-frameworks-guide'
+      path: '/blog/decision-making-frameworks-guide'
+      fullPath: '/blog/decision-making-frameworks-guide'
+      preLoaderRoute: typeof BlogDecisionMakingFrameworksGuideRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/diagnostics/audio': {
+      id: '/diagnostics/audio'
+      path: '/diagnostics/audio'
+      fullPath: '/diagnostics/audio'
+      preLoaderRoute: typeof DiagnosticsAudioRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mission/$id': {
+      id: '/mission/$id'
+      path: '/mission/$id'
+      fullPath: '/mission/$id'
+      preLoaderRoute: typeof MissionIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/missions_/$n': {
+      id: '/missions_/$n'
+      path: '/missions/$n'
+      fullPath: '/missions/$n'
+      preLoaderRoute: typeof MissionsNRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -483,3 +483,13 @@ const rootRouteChildren: RootRouteChildren = {
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { startInstance } from './start.ts'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
+  }
+}
